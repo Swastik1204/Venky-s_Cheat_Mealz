@@ -19,7 +19,7 @@
     "@upstash/redis": "^1.36.2",
     "@vercel/functions": "^3.9.9",
     "daisyui": "^5.1.24",
-    "firebase": "^12.3.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "^13.6.0",
     "mailwright": "github:Swastik1204/mailwright#v2.0.0",
     "razorpay": "^2.9.6",
@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
-    "@firebase/rules-unit-testing": "^5.0.2",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@tailwindcss/postcss": "^4.1.13",
     "@types/react": "^19.1.13",
     "@types/react-dom": "^19.1.9",
